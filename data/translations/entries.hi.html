@@ -1,5 +1,131 @@
 <div>
-<header title="I2P समाचार">समाचार प्रेषण-पंक्ति एवं राउटर अद्यतन</header><article id="urn:uuid:81b7a4f9-b254-4402-bfbe-60a1a891bc2b" title="" href="http://i2p-projekt.i2p/en/blog/post/2026/02/09/i2p_2.11.0_release" author="idk" published="2026-02-09T15:00:00Z" updated="2026-02-09T15:00:00Z"><details><summary></summary></details><p></p>
+<header title="I2P समाचार">समाचार प्रेषण-पंक्ति एवं राउटर अद्यतन</header>
+<article
+  id="urn:uuid:dba84ec9-eeba-433f-aba7-e89e0d28d8bd"
+  title="I2P 2.14.1 Release"
+  href="http://i2p-projekt.i2p/en/blog/2026/11/04/i2p_2.14.1_release"
+  author="zzz"
+  published="2026-11-04T10:00:00Z"
+  updated="2026-11-04T10:00:00Z">
+<details>
+<summary>I2P 2.14.1 Release</summary>
+</details>
+<p>
+I2P 2.14.1 is released with a fix for a serious bug affecting connectivity.
+The outbound NTCP2-PQ handshake did not account for the larger PQ key sizes and would always fail.
+The fix will improve connection reliability and netdb stability, especially for lower-bandwidth, non-floodfill routers.
+</p><p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</article>
+<article
+  id="urn:uuid:e709ce82-1e28-4709-abe0-590cd8fd1ee9"
+  title="I2P 2.14.0 Release"
+  href="http://i2p-projekt.i2p/en/blog/2026/10/20/i2p_2.14.0_release"
+  author="idk"
+  published="2026-10-20T21:00:00Z"
+  updated="2026-10-20T21:00:00Z">
+<details>
+<summary>I2P 2.14.0 Release</summary>
+</details>
+<p>
+I2P 2.14.0 is mostly bug fixes and hardening, with most of the work in the BitTorrent client (i2psnark).
+It includes bug fixes across several systems improving security and stability.
+</p>
+<p>
+i2psnark: magnet links now use all of their trackers, torrent creation and rechecking use less memory, and the client checks disk space before adding torrents and closes files properly.
+</p>
+<p>
+There are also a few security fixes, including a local downgrade that could bypass proxy authentication in i2ptunnel, an out-of-bounds read in garlic clove parsing, and a buffer overflow in NTCP.
+</p>
+<p>
+Under the hood, the streaming layer has some synchronization fixes, and tunnels no longer process duplicate fragments.
+</p>
+<p>
+For a detailed changelog, please see the <a href="/viewhistory">local changelog</a>.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</article>
+<article
+  id="urn:uuid:7a7e6b34-e814-4194-b5a3-0dd06c2075f9"
+  title="I2P 2.13.0 Release"
+  href="http://i2p-projekt.i2p/en/blog/2026/07/20/i2p-2.13.0-release"
+  author="idk"
+  published="2026-07-20T16:00:00Z"
+  updated="2026-07-20T16:00:00Z">
+<details>
+<summary>I2P 2.13.0 Release</summary>
+</details>
+<p>
+This release of I2P, 2.13.0, has been focused on post-quantum support, performance improvements, and bug fixes that improve usability.
+</p>
+<p>
+Since the 2.12.0 release (April 2026), development has focused on stronger encryption, better bandwidth management, network stability, and a more usable console.
+</p>
+<p>
+Post-quantum protection is now fully available on the main transports (NTCP2 and SSU2), guarding against future "harvest now, decrypt later" attacks.
+The underlying cryptography library has been updated with constant-time operations prevent timing-based attacks.
+Legacy transport code (SSU1) has been fully removed.
+</p>
+<p>
+Tunnels now have per-tunnel bandwidth limits, preventing any single tunnel from monopolizing your connection.
+The system is smarter about congestion.
+</p>
+<p>
+Peer discovery and selection have been tuned for reliability.
+Floodfills are tracked more accurately.
+</p>
+<p>
+The web interface now shows a world map of routers in search results for RouterInfos in the NetDB.
+</p>
+<p>
+Containers now handle log rotation automatically, drop privileges properly, manage IP addresses correctly in containerized environments, and start up more reliably.
+</p>
+<p>
+The BitTorrent client (i2psnark) reannounces faster after magnet links resolve, handles edge cases better, and cleans up bandwidth limiters on exit.
+The email client (Susimail) offers an experimental standalone build and removes old login code.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</article>
+<article
+  id="urn:uuid:8be78aae-ef44-4da2-b1a2-f3eee6b0ae98"
+  title="I2P 2.12.0 Release"
+  href="http://i2p-projekt.i2p/en/blog/2026/04/20/i2p-2.12.0-release/"
+  author="idk"
+  published="2026-04-20T22:00:00Z"
+  updated="2026-04-20T22:00:00Z">
+<details>
+<summary>I2P 2.12.0 Release</summary>
+</details>
+<p>
+This release of I2P, 2.12.0, continues our work on improving the performance and security of the I2P network.
+It includes a number of bug fixes and improvements to the I2P software.
+</p>
+<p>
+Work continues on the implementation of post-quantum cryptography.
+Improvements to the existing post-quantum implementations improve stability and interoperability with other I2P implementations.
+We encourage early adopters to continue testing and providing feedback to the I2P team.
+</p>
+<p>
+A SAMv3 bug which was affecting applications by causing failed lookups has been fixed.
+Users of SAMv3 applications such as Bitcoin and Bittorrent clients should update to this release to resolve these issues.
+</p>
+<p>
+For a detailed changelog, please see the <a href="/viewhistory">local changelog</a>.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</article>
+<article id="urn:uuid:81b7a4f9-b254-4402-bfbe-60a1a891bc2b" title="" href="http://i2p-projekt.i2p/en/blog/post/2026/02/09/i2p_2.11.0_release" author="idk" published="2026-02-09T15:00:00Z" updated="2026-02-09T15:00:00Z"><details><summary></summary></details><p></p>
 <p></p>
 <p></p>
 <p></p>
@@ -56,7 +182,52 @@
 <p></p>
 <p></p>
 <p></p>
-</article><article id="urn:uuid:d960054d-6e03-4638-b808-cd3dadae40d5" title="" href="http://i2p-projekt.i2p/en/blog/post/2023/4/12/new_release_2.2.1" author="idk" published="2023-04-12T03:00:00Z" updated="2023-04-12T03:00:00Z"><details><summary></summary></details><p></p>
+</article>
+<article
+  id="urn:uuid:68a13d95-a56a-4a69-9888-4378e0d180ac"
+  title="New Release I2P 2.3.0 - Security Fixes, Tweakable blocklists, DTG API"
+  href="http://i2p-projekt.i2p/en/blog/2023/06/25/i2p-release-2.3.0"
+  author="idk"
+  published="2023-06-25T12:00:00Z"
+  updated="2023-06-25T12:00:00Z">
+<details>
+<summary>I2P 2.3.0 - Security Fixes, Tweakable blocklists, DTG API</summary>
+</details>
+<p>
+This release contains fixes for CVE-2023-36325.
+CVE-2023-36325 is a context-confusion bug which occurred in the bloom filter.
+An attacker crafts an I2NP message containing a unique messageID, and sends that messageID to a client.
+The message, after passing through the bloom filter, is not allowed to be re-used in a second message.
+The attacker then sends the same message directly to the router.
+The router passes the message to the bloom filter, and is dropped.
+This leaks the information that the messageID has been seen before, giving the attacker a strong reason to believe that the router is hosting the client.
+This has been fixed by separting the bloom filter's functionality into different contexts based on whether a message came down a client tunnel, an exploratory tunnel, was sent to the router directly.
+Under normal circumstances, this attack takes several days to perform successfully and may be confounded by several factors such as routers restarting during the attack phase and sensitivity to false-positives.
+Users of Java I2P are recommended to update immediately to avoid the attack.
+</p>
+<p>
+In the course of fixing this context confusion bug, we have revised some of our strategies to code defensively, against these types of leaks.
+This includes tweaks to the netDb, the rate-limiting mechanisms, and the behavior of floodfill routers.
+</p>
+<p>
+This release adds not_bob as a second default hosts provider, and adds <a href="http://notbob.i2p">notbob.i2p</a> and <a href="http://ramble.i2p">ramble.i2p</a> to the console homepage.
+</p>
+<p>
+This release also contains a tweakable blocklist.
+Blocklisting is semi-permanent, each blocked IP address is normally blocked until the router is restarted.
+Users who observe explosive blocklist growth during sybil attacks may opt-in to shorter timeouts by configuring the blocklist to expire entries at an interval.
+This feature is off-by-default and is only recommended for advanced users at this time.
+</p>
+<p>
+This release also includes an API for plugins to modify with the Desktop GUI(DTG).
+It is now possible to add menu items to the system tray, enabling more intuitive launching of plugins which use native application interfaces.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</article>
+<article id="urn:uuid:d960054d-6e03-4638-b808-cd3dadae40d5" title="" href="http://i2p-projekt.i2p/en/blog/post/2023/4/12/new_release_2.2.1" author="idk" published="2023-04-12T03:00:00Z" updated="2023-04-12T03:00:00Z"><details><summary></summary></details><p></p>
 <p></p>
 <p></p>
 </article><article id="urn:uuid:3b44ff84-d820-4976-bb4a-9c6e4dd3e362" title="" href="http://i2p-projekt.i2p/en/blog/post/2023/3/13/new_release_2.2.0" author="idk" published="2023-03-13T17:00:00Z" updated="2023-03-13T17:00:00Z"><details><summary></summary></details><p></p>
