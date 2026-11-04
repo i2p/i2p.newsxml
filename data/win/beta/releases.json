@@ -6,7 +6,7 @@
     "minJavaVersion": "17",
     "updates": {
       "su3": {
-        "torrent": "magnet:?xt=urn:btih:1bda6439eac99fd81eb0e1b4dfff444d51fe4f9f&dn=i2pwinupdate.su3&tr=http://tracker2.postman.i2p/announce.php",
+        "torrent": "magnet:?xt=urn:btih:ca113e4961b2856bc6a1c120693a5bee5069dcbd&tr=http://w7tpbzncbcocrqtwwm3nezhnnsw4ozadvi2hmvzdhrqzfxfum7wa.b32.i2p/a&dn=I2P-Easy-Install-Bundle-2.14.0-signed.su3&xl=81989280",
         "url": [
           "http://cmlvk6ux6hayoagl2atqxu7qqut52xbhas7znkxjytjz7eivzs3q.b32.i2p/2.14.0/i2pwinupdate.su3"
         ]
