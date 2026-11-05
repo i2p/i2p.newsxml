@@ -2,18 +2,18 @@
 <feed xmlns:i2p="http://geti2p.net/en/docs/spec/updates" xmlns="http://www.w3.org/2005/Atom" xml:lang="zh_TW">
   <id>urn:uuid:60a76c80-d399-11d9-b91C-543213999af6</id>
   <title>I2P 新聞</title>
-  <updated>2026-10-23T01:39:30.969159+00:00</updated>
+  <updated>2026-11-04T23:55:35.317827+00:00</updated>
   <link href="http://i2p-projekt.i2p/"/>
   <link href="http://tc73n4kivdroccekirco7rhgxdg5f3cjvbaapabupeyzrqwv5guq.b32.i2p/news.atom.xml" rel="self"/>
   <link href="http://dn3tvalnjz432qkqsvpfdqrwpqkw3ye4n4i2uyfr4jexvo3sp5ka.b32.i2p/news/news.atom.xml" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>新聞提要和路由器更新</subtitle>
-  <i2p:release date="2026-10-20" minVersion="0.9.9" minJavaVersion="17">
-    <i2p:version>2.14.0</i2p:version>
+  <i2p:release date="2026-11-04" minVersion="0.9.9" minJavaVersion="17">
+    <i2p:version>2.14.1</i2p:version>
     <i2p:update type="su3">
-      <i2p:torrent href="magnet:?xt=urn:btih:c4d86320d18e2695582cef4c6c3a983620b4e09a&amp;dn=i2pupdate-2.14.0.su3&amp;tr=http://opentracker.dg2.i2p/announce.php&amp;xl=21554514"/>
-      <i2p:url href="http://cmlvk6ux6hayoagl2atqxu7qqut52xbhas7znkxjytjz7eivzs3q.b32.i2p/2.14.0/i2pupdate.su3"/>
-      <i2p:url href="http://stats.i2p/i2p/2.14.0/i2pupdate.su3"/>
+      <i2p:torrent href="magnet:?xt=urn:btih:1f08cff0e4959da1ccc61d65618312772e5efdde&amp;tr=http://tracker2.postman.i2p/announce.php&amp;dn=i2pupdate-2.14.1"/>
+      <i2p:url href="http://cmlvk6ux6hayoagl2atqxu7qqut52xbhas7znkxjytjz7eivzs3q.b32.i2p/2.14.1/i2pupdate.su3"/>
+      <i2p:url href="http://stats.i2p/i2p/2.14.1/i2pupdate.su3"/>
     </i2p:update>
   </i2p:release>
   <i2p:blocklist signer="zzz@mail.i2p" sig="6:ZkIGxnGgMTM2UwglKaEzIhUUWqNXN4Ue4PWeOjOwhvdxTX9wi5KpczisUFunWLDty31-88LT665pdW6kxagYtjk4pQPNM8Ejq7UTOjWMNt4AuxkrlKh44BWiEbhjR9BBLivQWn3IqkiXtLMOC-GOrZeG77RlUa9Nl3jNzCfwDWr8sjy7-dF8qg8t1r18HPojHqSvV8IR9jlV8GYp~T36uOXKP30VwYL91yNhQWOzZtVatnAeFUBVSFvWJR9IHjmre-RZnkcS7RgPLgbp1i-0mTQkm-jCAuJX~chBGWQYJqJvCRi9om0Y093WEqRyNzOO7VyLbTo85t8Nzk8nxNSOowLw0SBWp5IC19R4K10iOfN-kld7EQJz4dbXLpctITY4RaDLOF4be6lWIBm1rV1-wbxT17a3zZSCE7-MRfeSofVo0qKx~B57MeDkWNrYdfhzgagRnEHRyc8M84p3QsqcmSgGdsXeiN~RZcWNmSgedTJ8ctkTGq9LxCPjrfhsjbsnL6HS7MjhOg4-g9WWJrQ1~mr6ovso-bK2f6TwLiyGrd--NGoQCFyLBo8WgTTxwbr3jEidmSqnJUj6IwgZEbf7523K5s9NhsFIc9I8iNQjsIT110T0cEPT~zr5bCdoAkPIcQMyZ2zUXexAQWP~R49LCUxGHHUuoGnDXKCVe2nMcdk=">
@@ -149,6 +149,64 @@
     <i2p:block>193.32.249.139</i2p:block>
     <i2p:block>2a03:1b20:6:f011:0:0:0:a07e</i2p:block>
   </i2p:blocklist>
+  <entry>
+    <id>urn:uuid:dba84ec9-eeba-433f-aba7-e89e0d28d8bd</id>
+    <title>I2P 2.14.1 Release</title>
+    <updated>2026-11-04T10:00:00+00:00</updated>
+    <author>
+      <name>zzz</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+I2P 2.14.1 is released with a fix for a serious bug affecting connectivity.
+The outbound NTCP2-PQ handshake did not account for the larger PQ key sizes and would always fail.
+The fix will improve connection reliability and netdb stability, especially for lower-bandwidth, non-floodfill routers.
+</p><p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/11/04/i2p_2.14.1_release"/>
+    <summary>I2P 2.14.1 Release</summary>
+    <published>2026-11-04T10:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:e709ce82-1e28-4709-abe0-590cd8fd1ee9</id>
+    <title>I2P 2.14.0 Release</title>
+    <updated>2026-10-20T21:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+I2P 2.14.0 is mostly bug fixes and hardening, with most of the work in the BitTorrent client (i2psnark).
+It includes bug fixes across several systems improving security and stability.
+</p>
+<p>
+i2psnark: magnet links now use all of their trackers, torrent creation and rechecking use less memory, and the client checks disk space before adding torrents and closes files properly.
+</p>
+<p>
+There are also a few security fixes, including a local downgrade that could bypass proxy authentication in i2ptunnel, an out-of-bounds read in garlic clove parsing, and a buffer overflow in NTCP.
+</p>
+<p>
+Under the hood, the streaming layer has some synchronization fixes, and tunnels no longer process duplicate fragments.
+</p>
+<p>
+For a detailed changelog, please see the <a href="/viewhistory">local changelog</a>.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/10/20/i2p_2.14.0_release"/>
+    <summary>I2P 2.14.0 Release</summary>
+    <published>2026-10-20T21:00:00+00:00</published>
+  </entry>
   <entry>
     <id>urn:uuid:7a7e6b34-e814-4194-b5a3-0dd06c2075f9</id>
     <title>I2P 2.13.0 Release</title>
@@ -1359,6 +1417,24 @@ Debian 软件包 Wheezy 和 Stretch，以及 Ubuntu 软件包 Trusty 和 Precise
     <link href="http://i2p-projekt.i2p/en/blog/2018/01/30/0.9.33-release"/>
     <summary>0.9.33 包含問題修復</summary>
     <published>2018-01-30T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:dc95b7d9-0c55-472e-8cd9-cf485a495c2c</id>
+    <title>KAISER、Meltdown 和 Spectre</title>
+    <updated>2018-01-04T12:00:00+00:00</updated>
+    <author>
+      <name>echelon</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml"><p>在最近幾年銷售出的電腦 CPU 中，發現了幾個嚴重的安全問題，這些 CPU 被用在幾乎全球全部的電腦上，包含一部分的手機。 這幾個安全問題被命名為 “Kaiser”，“Meltdown”和“Spectre”。</p>
+<p>KAISER / KPTI 白皮書可以在<a href="https://gruss.cc/files/kaiser.pdf" target="_blank">KAISER.pdf</a>下找到，Meltdown 放在<a href="https://meltdownattack.com/meltdown.pdf" target="_blank">Meltdown.pdf</a>下，而 SPECTER 放在<a href="https://spectreattack.com/spectre.pdf" target="_blank">Spectre.pdf</a>下。 英特爾首先回應的部分，放在<a href="https://newsroom.intel.com/news/intel-responds-to-security-research-findings/" target="_blank">英特爾回應</a>下。</p>
+<p>提醒在使用 I2P 的各位大德，即時更新您在使用的 I2P 是很重要的。請您一旦發現有新的版本發佈，就立即做更新動作。提醒您 Windows 10 的補丁已經發佈，Windows 7 和Windows 8 的補丁，即將發佈。 MacOS 的補丁也已經發佈。 許多 Linux 系統（擁有較新版本的內核）都得到了新的修復程式。 同樣在 Android 系統上，一個 2018年1月2日發佈的修復補丁，修復了軟體安全上的問題。
+請您務必即時更新您的軟體。</p>
+</div>
+    </content>
+    <link href="https://gruss.cc/files/kaiser.pdf"/>
+    <summary>沒有絕對安全的系統；只有不斷維護系統的安全，才能保障系統的相對安全</summary>
+    <published>2018-01-04T12:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:a6fc490b-2877-4cbf-afa8-d6e7d4637440</id>

@@ -2,17 +2,17 @@
 <feed xmlns:i2p="http://geti2p.net/en/docs/spec/updates" xmlns="http://www.w3.org/2005/Atom" xml:lang="it">
   <id>urn:uuid:60a76c80-d399-11d9-b91C-543213999af6</id>
   <title>I2P News</title>
-  <updated>2026-10-23T01:52:02.557154+00:00</updated>
+  <updated>2026-11-05T02:12:38.643088+00:00</updated>
   <link href="http://i2p-projekt.i2p/"/>
   <link href="http://tc73n4kivdroccekirco7rhgxdg5f3cjvbaapabupeyzrqwv5guq.b32.i2p/news.atom.xml" rel="self"/>
   <link href="http://dn3tvalnjz432qkqsvpfdqrwpqkw3ye4n4i2uyfr4jexvo3sp5ka.b32.i2p/news/news.atom.xml" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <subtitle>News feed, and router updates</subtitle>
+  <subtitle>News feed e aggiornamenti dei router</subtitle>
   <i2p:release date="2026-07-20" minVersion="0.9.9" minJavaVersion="17">
-    <i2p:version>2.13.0</i2p:version>
+    <i2p:version>2.14.0</i2p:version>
     <i2p:update type="su3">
-      <i2p:torrent href="magnet:?xt=urn:btih:b4bb6f566e29904c347bbd13fa9104f300f7edc1&amp;tr=http://tracker2.postman.i2p/announce.php"/>
-      <i2p:url href="http://cmlvk6ux6hayoagl2atqxu7qqut52xbhas7znkxjytjz7eivzs3q.b32.i2p/2.13.0/I2P-2.13.0.dmg.su3"/>
+      <i2p:torrent href="magnet:?xt=urn:btih:0a56e19077b33505d6c60a848969cef3a94ee6fc&amp;tr=http://w7tpbzncbcocrqtwwm3nezhnnsw4ozadvi2hmvzdhrqzfxfum7wa.b32.i2p/a&amp;dn=I2P-2.14.0.dmg.su3&amp;xl=75164879"/>
+      <i2p:url href="http://cmlvk6ux6hayoagl2atqxu7qqut52xbhas7znkxjytjz7eivzs3q.b32.i2p/2.14.0/I2P-2.14.0.dmg.su3"/>
     </i2p:update>
   </i2p:release>
   <i2p:blocklist signer="zzz@mail.i2p" sig="6:ZkIGxnGgMTM2UwglKaEzIhUUWqNXN4Ue4PWeOjOwhvdxTX9wi5KpczisUFunWLDty31-88LT665pdW6kxagYtjk4pQPNM8Ejq7UTOjWMNt4AuxkrlKh44BWiEbhjR9BBLivQWn3IqkiXtLMOC-GOrZeG77RlUa9Nl3jNzCfwDWr8sjy7-dF8qg8t1r18HPojHqSvV8IR9jlV8GYp~T36uOXKP30VwYL91yNhQWOzZtVatnAeFUBVSFvWJR9IHjmre-RZnkcS7RgPLgbp1i-0mTQkm-jCAuJX~chBGWQYJqJvCRi9om0Y093WEqRyNzOO7VyLbTo85t8Nzk8nxNSOowLw0SBWp5IC19R4K10iOfN-kld7EQJz4dbXLpctITY4RaDLOF4be6lWIBm1rV1-wbxT17a3zZSCE7-MRfeSofVo0qKx~B57MeDkWNrYdfhzgagRnEHRyc8M84p3QsqcmSgGdsXeiN~RZcWNmSgedTJ8ctkTGq9LxCPjrfhsjbsnL6HS7MjhOg4-g9WWJrQ1~mr6ovso-bK2f6TwLiyGrd--NGoQCFyLBo8WgTTxwbr3jEidmSqnJUj6IwgZEbf7523K5s9NhsFIc9I8iNQjsIT110T0cEPT~zr5bCdoAkPIcQMyZ2zUXexAQWP~R49LCUxGHHUuoGnDXKCVe2nMcdk=">
@@ -148,6 +148,121 @@
     <i2p:block>193.32.249.139</i2p:block>
     <i2p:block>2a03:1b20:6:f011:0:0:0:a07e</i2p:block>
   </i2p:blocklist>
+  <entry>
+    <id>urn:uuid:dba84ec9-eeba-433f-aba7-e89e0d28d8bd</id>
+    <title>I2P 2.14.1 Release</title>
+    <updated>2026-11-04T10:00:00+00:00</updated>
+    <author>
+      <name>zzz</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+I2P 2.14.1 is released with a fix for a serious bug affecting connectivity.
+The outbound NTCP2-PQ handshake did not account for the larger PQ key sizes and would always fail.
+The fix will improve connection reliability and netdb stability, especially for lower-bandwidth, non-floodfill routers.
+</p><p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/11/04/i2p_2.14.1_release"/>
+    <summary>I2P 2.14.1 Release</summary>
+    <published>2026-11-04T10:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:2b1db5e8-e0c9-45d3-b8ac-28901140c37a</id>
+    <title>I2P for Mac 2.14.0</title>
+    <updated>2026-10-23T23:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+I2P 2.14.0 is mostly bug fixes and hardening, with most of the work in the BitTorrent client (i2psnark).
+It includes bug fixes across several systems improving security and stability.
+</p>
+<p>
+i2psnark: magnet links now use all of their trackers, torrent creation and rechecking use less memory, and the client checks disk space before adding torrents and closes files properly.
+</p>
+<p>
+There are also a few security fixes, including a local downgrade that could bypass proxy authentication in i2ptunnel, an out-of-bounds read in garlic clove parsing, and a buffer overflow in NTCP.
+</p>
+<p>
+Under the hood, the streaming layer has some synchronization fixes, and tunnels no longer process duplicate fragments.
+</p>
+<p>
+For a detailed changelog, please see the <a href="/viewhistory">local changelog</a>.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/10/20/i2p_2.14.0_release"/>
+    <summary>I2P 2.14.0 Release</summary>
+    <published>2026-10-23T23:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:e709ce82-1e28-4709-abe0-590cd8fd1ee9</id>
+    <title>I2P 2.14.0 Release</title>
+    <updated>2026-10-20T21:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+I2P 2.14.0 is mostly bug fixes and hardening, with most of the work in the BitTorrent client (i2psnark).
+It includes bug fixes across several systems improving security and stability.
+</p>
+<p>
+i2psnark: magnet links now use all of their trackers, torrent creation and rechecking use less memory, and the client checks disk space before adding torrents and closes files properly.
+</p>
+<p>
+There are also a few security fixes, including a local downgrade that could bypass proxy authentication in i2ptunnel, an out-of-bounds read in garlic clove parsing, and a buffer overflow in NTCP.
+</p>
+<p>
+Under the hood, the streaming layer has some synchronization fixes, and tunnels no longer process duplicate fragments.
+</p>
+<p>
+For a detailed changelog, please see the <a href="/viewhistory">local changelog</a>.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/10/20/i2p_2.14.0_release"/>
+    <summary>I2P 2.14.0 Release</summary>
+    <published>2026-10-20T21:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:f1106479-8b53-4e98-b536-81f5f688f90f</id>
+    <title>I2P Easy Install for Mac</title>
+    <updated>2026-07-20T17:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+This package re-enables automatic updates for the I2P Easy-Install Bundle for Mac.
+This product is still experimental, please report bugs on #i2p-dev.
+</p>
+<p>
+For a detailed changelog of I2P 2.13.0 changes, please see the <a href="/viewhistory">local changelog</a>.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/07/20/i2p-2.13.0-release/"/>
+    <summary>I2P Easy Install for Mac</summary>
+    <published>2026-07-20T17:00:00+00:00</published>
+  </entry>
   <entry>
     <id>urn:uuid:7a7e6b34-e814-4194-b5a3-0dd06c2075f9</id>
     <title>I2P 2.13.0 Release</title>
@@ -437,9 +552,30 @@ As usual, we recommend that you update to this release. The best way to maintain
     <published>2025-03-17T14:00:00+00:00</published>
   </entry>
   <entry>
+    <id>urn:uuid:847ddf63-9aa5-41e7-a3ac-48cb277d883e</id>
+    <title>Local Access Bug</title>
+    <updated>2025-02-08T16:00:00+00:00</updated>
+    <author>
+      <name>zzz</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+In 2.8.0, browsing to a local site (either by hostname or b32) will fail. The workaround is using localhost and the server port, usually 7658, to bypass I2P. For example, <a href="http://127.0.0.1:7658/">http://127.0.0.1:7658/</a>. We apologize for the issue and are working on a fix.
+</p>
+<p>
+As usual, we recommend that you update to this release. The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2025/02/03/i2p_2.8.0_release"/>
+    <summary>2.8.0 Local Access Bug</summary>
+    <published>2025-02-08T16:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:06f15e55-4cdb-4d17-9d55-a0b289017994</id>
     <title>I2P 2.8.0 Release</title>
-    <updated>2025-02-08T16:00:00+00:00</updated>
+    <updated>2025-02-03T13:00:00+00:00</updated>
     <author>
       <name>zzz</name>
     </author>
@@ -458,7 +594,7 @@ As usual, we recommend that you update to this release. The best way to maintain
     </content>
     <link href="http://i2p-projekt.i2p/en/blog/post/2025/02/03/i2p_2.8.0_release"/>
     <summary>I2P 2.8.0 Release</summary>
-    <published>2025-02-08T16:00:00+00:00</published>
+    <published>2025-02-03T13:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:f6a17bb2-0c3c-4028-9e1e-bf1b9a9439c0</id>
@@ -539,7 +675,7 @@ As usual, we recommend that you update to this release. The best way to maintain
     <content type="xhtml">
       <div xmlns="http://www.w3.org/1999/xhtml">
 <p>
-The I2P network is currently under a Denial-of-Service attack. This attack affects I2P and i2pd but in different ways and is having a serious effect on network health. Reachability of I2P sites is badly degraded.
+I2P 2.5.2 is released to fix a bug introduced in 2.5.0 causing truncation of some HTTP content.
 </p>
 <p>
 As usual, we recommend that you update to this release. The best way to maintain security and help the network is to run the latest release.
@@ -547,7 +683,7 @@ As usual, we recommend that you update to this release. The best way to maintain
 </div>
     </content>
     <link href="http://i2p-projekt.i2p/en/blog/post/2024/05/15/2.5.2-Release"/>
-    <summary>2.5.2 con correzione HTTP</summary>
+    <summary>2.5.2 with HTTP fix</summary>
     <published>2024-05-15T12:00:00+00:00</published>
   </entry>
   <entry>
@@ -576,6 +712,27 @@ As usual, we recommend that you update to this release. The best way to maintain
     <link href="http://i2p-projekt.i2p/en/blog/post/2024/05/06/i2p_2.5.1_released"/>
     <summary>I2P Release 2.5.1 released to address Denial-of-Service Attacks</summary>
     <published>2024-05-06T10:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:1dfa95f0-faed-4bb3-900a-c532b9ae5c9d</id>
+    <title>Stormy Weather</title>
+    <updated>2024-04-25T22:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+The I2P network is currently under a Denial-of-Service attack. This attack affects I2P and i2pd but in different ways and is having a serious effect on network health. Reachability of I2P sites is badly degraded.
+</p>
+<p>
+As usual, we recommend that you update to this release. The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2024/04/25/stormy-weather"/>
+    <summary>Network Weather: Stormy. I2P is under attack.</summary>
+    <published>2024-04-25T22:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:d0b633da-0f36-409e-9b2a-9a3b03b033c3</id>
@@ -1539,6 +1696,29 @@ As usual, we recommend that you update to this release. The best way to maintain
     <published>2018-01-30T12:00:00+00:00</published>
   </entry>
   <entry>
+    <id>urn:uuid:dc95b7d9-0c55-472e-8cd9-cf485a495c2c</id>
+    <title>KAISER, Meltdown, Spectre</title>
+    <updated>2018-01-04T12:00:00+00:00</updated>
+    <author>
+      <name>echelon</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+Dei difetti molto gravi sono stati riscontrati nelle CPU moderne usate da quasi tutti i computer del mondo, inclusi i cellulari. Questi problemi di sicurezza sono denominati "Kaiser", "Meltdown" e "Spectre".
+</p><p>
+The whitepaper for KAISER/KPTI can be found under <a href="https://gruss.cc/files/kaiser.pdf" target="_blank">KAISER.pdf</a>, Meltdown under <a href="https://meltdownattack.com/meltdown.pdf" target="_blank">Meltdown.pdf</a>, and SPECTRE under <a href="https://spectreattack.com/spectre.pdf" target="_blank">Spectre.pdf</a>. Intels first response is listed under <a href="https://newsroom.intel.com/news/intel-responds-to-security-research-findings/" target="_blank">Intels response</a>.
+</p><p>
+It is important for our I2P users to update your system, as long as updates are available. Windows 10 patches are availble from now on, Windows 7 and 8 will follow soon. MacOS patches are already available, to. Lots of Linux systems have a newer Kernel with a included fix available, too. Same applies to Android, which security fix of 2nd Jan 2018 includes a patch for this issues.
+Please update your systems as soon as available and possible.
+</p>
+</div>
+    </content>
+    <link href="https://gruss.cc/files/kaiser.pdf"/>
+    <summary>Security issues found in nearly every system</summary>
+    <published>2018-01-04T12:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:a6fc490b-2877-4cbf-afa8-d6e7d4637440</id>
     <title>34C3e</title>
     <updated>2018-01-04T12:00:00+00:00</updated>
@@ -1585,22 +1765,22 @@ It is important for our I2P users to update your system, as long as updates are 
   </entry>
   <entry>
     <id>urn:uuid:48298a7a-e365-4719-a6ac-cb335cf0a4ce</id>
-    <title>La versione 0.9.30 è disponibile</title>
+    <title>La versione 0.9.31 è disponibile</title>
     <updated>2017-08-07T12:00:00+00:00</updated>
     <author>
       <name>zzz</name>
     </author>
     <content type="xhtml">
       <div xmlns="http://www.w3.org/1999/xhtml">
-<p>
-0.9.30 contains an upgrade to Jetty 9 and Tomcat 8. The previous versions are no longer supported, and are not available in the upcoming Debian Stretch and Ubuntu Zesty releases. The router will migrate the jetty.xml configuration file for each Jetty website to the new Jetty 9 setup. This should work for recent, unmodified configurations but may not work for modified or very old setups. Verify that your Jetty website works after upgrading, and contact us on IRC if you need assistance.
+<p>Le modifiche apportate in questa release sono molto più evidenti del solito! Abbiamo aggiornato la console del router per facilitarne la comprensione, migliorata l'accessibilità e il supporto ai browser cross-browser e in generale sistemati alcuni problemi. Questo è il primo passo della pianificazione a lungo termine che prevede di rendere la console del router più user-friendly. Abbiamo anche aggiunto i voti e commenti per i torrent, commenti di supporto a i2psnark.
 </p><p>
-As usual, we recommend that you update to this release. The best way to maintain security and help the network is to run the latest release.
+Come sempre consigliamo ad ogni utente di aggiornare il proprio sistema a questa versione. Il modo migliore per essere anonimi ed aiutare gli altri ad esserlo è eseguire un software aggiornato.
+</p><p>Also we did hand out lots of stickers and gave information about our project to anyone asking. Our annual I2P dinner was a full success as a thank you to all attendees for ongoing support of I2P.
 </p>
 </div>
     </content>
     <link href="http://i2p-projekt.i2p/en/blog/2017/08/07/0.9.31-release"/>
-    <summary>0.9.30 aggiorna a Jetty 9</summary>
+    <summary>0.9.31 con aggiornamenti della console</summary>
     <published>2017-08-07T12:00:00+00:00</published>
   </entry>
   <entry>
@@ -1625,8 +1805,28 @@ As usual, we recommend that you update to this release. The best way to maintain
   </entry>
   <entry>
     <id>urn:uuid:3b9b01cf-23ec-4aeb-ab20-2f79e8396c4f</id>
-    <title>0.9.29 Releasee</title>
+    <title>La versione 0.9.30 è disponibile</title>
     <updated>2017-05-03T12:00:00+00:00</updated>
+    <author>
+      <name>zzz</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+0.9.30 contains an upgrade to Jetty 9 and Tomcat 8. The previous versions are no longer supported, and are not available in the upcoming Debian Stretch and Ubuntu Zesty releases. The router will migrate the jetty.xml configuration file for each Jetty website to the new Jetty 9 setup. This should work for recent, unmodified configurations but may not work for modified or very old setups. Verify that your Jetty website works after upgrading, and contact us on IRC if you need assistance.
+</p><p>
+As usual, we recommend that you update to this release. The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2017/05/03/0.9.30-release"/>
+    <summary>0.9.30 aggiorna a Jetty 9</summary>
+    <published>2017-05-03T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:5f5166f0-a1c3-4ca9-9db0-32a157eb6ca7</id>
+    <title>0.9.29 Releasee</title>
+    <updated>2017-02-27T12:00:00+00:00</updated>
     <author>
       <name>zzz</name>
     </author>
@@ -1639,9 +1839,9 @@ Come sempre consigliamo ad ogni utente di aggiornare il proprio sistema a questa
 </p>
 </div>
     </content>
-    <link href="http://i2p-projekt.i2p/en/blog/2017/05/03/0.9.30-release"/>
+    <link href="http://i2p-projekt.i2p/en/blog/2017/02/27/0.9.29-release"/>
     <summary>La versione 0.9.29 corregge diversi errori</summary>
-    <published>2017-05-03T12:00:00+00:00</published>
+    <published>2017-02-27T12:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:cb742cac-df38-11e6-aed3-00163e5e6c1b</id>
@@ -1805,7 +2005,7 @@ The best way to help the network and stay secure is to run the latest release.
   </entry>
   <entry>
     <id>urn:uuid:8390114d-8e50-45fd-8b4d-3e613bdd034e</id>
-    <title>La versione 0.9.22 è disponibile</title>
+    <title>La versione 0.9.24 è disponibile</title>
     <updated>2016-01-27T18:00:00+00:00</updated>
     <author>
       <name>zzz</name>
@@ -1813,18 +2013,18 @@ The best way to help the network and stay secure is to run the latest release.
     <content type="xhtml">
       <div xmlns="http://www.w3.org/1999/xhtml">
 <p>
-0.9.22 contains fixes for i2psnark getting stuck before completion, and begins the migration of router infos to new, stronger Ed25519 signatures. To reduce network churn, your router will have only a small probability of converting to Ed25519 at each restart. When it does rekey, expect to see lower bandwidth usage for a couple of days as it reintegrates into the network with its new identity. If all goes well, we will accelerate the rekeying process in the next release.
+0.9.24 contains a new version of SAM (v3.2) and numerous bug fixes and efficiency improvements. Note that this release is the first to require Java 7. Please update to Java 7 or 8 as soon as possible. Your router will not automatically update if you are using Java 6.
 </p><p>
-I2PCon Toronto was a big success! All the presentations and videos are listed on the <a href="http://i2p-projekt.i2p/en/about/i2pcon/2015">I2PCon page</a>.
+To prevent the problems caused by the ancient commons-logging library, we have removed it. This will cause very old I2P-Bote plugins (0.2.10 and below, signed by HungryHobo) to crash if they have IMAP enabled. The recommended fix is to replace your old I2P-Bote plugin with the current one signed by str4d. For more details, see <a href="http://bote.i2p/news/0.4.3">this post</a>.
+</p><p>
+We had a great <a href="http://i2p-projekt.i2p/en/blog/2016/01/23/32C3">32C3 Congress</a> and are making good progress on our 2016 project plans. Echelon gave a talk on I2P's history and current status, and his slides are <a href="http://whnxvjwjhzsske5yevyokhskllvtisv5ueokw6yvh6t7zqrpra2q.b32.i2p/media/ccc/2015/I2P_Still_alive.pdf">here</a> (pdf). Str4d attended <a href="http://www.realworldcrypto.com/rwc2016/program">Real World Crypto</a> and gave a talk on our crypto migration, his slides are <a href="http://whnxvjwjhzsske5yevyokhskllvtisv5ueokw6yvh6t7zqrpra2q.b32.i2p/media/rwc/2016/rwc2016-str4d-slides.pdf">here</a> (pdf).
 </p><p>
 Come sempre consigliamo ad ogni utente di aggiornare il proprio sistema a questa versione. Il modo migliore per essere anonimi ed aiutare gli altri ad esserlo è eseguire un software aggiornato.
-</p><p>
-I2P will be at 33C3, please stop by our table and give us your ideas on how to improve the network. We will review our 2017 roadmap and priorities 2017 at the Congress.
 </p>
 </div>
     </content>
     <link href="http://i2p-projekt.i2p/en/blog/2016/01/27/0.9.24-release"/>
-    <summary>La versione 0.9.22 risolve diversi bug; inoltre inizia la migrazione ad Ed25519.</summary>
+    <summary>0.9.24 corregge diversi bug e migliora le prestazioni del sistema</summary>
     <published>2016-01-27T18:00:00+00:00</published>
   </entry>
   <entry>
@@ -1848,6 +2048,30 @@ I2P will be at 33C3, please stop by our table and give us your ideas on how to i
     <link href="http://i2p-projekt.i2p/en/blog/2015/11/19/0.9.23-release"/>
     <summary>La versione 0.9.23 risolve diversi bug; inoltre apporta alcuni piccoli miglioramenti ad I2PSnark</summary>
     <published>2015-11-19T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:fe93e501-255c-4558-af7e-1cd433939b43</id>
+    <title>La versione 0.9.22 è disponibile</title>
+    <updated>2015-09-12T18:00:00+00:00</updated>
+    <author>
+      <name>zzz</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+0.9.22 contains fixes for i2psnark getting stuck before completion, and begins the migration of router infos to new, stronger Ed25519 signatures. To reduce network churn, your router will have only a small probability of converting to Ed25519 at each restart. When it does rekey, expect to see lower bandwidth usage for a couple of days as it reintegrates into the network with its new identity. If all goes well, we will accelerate the rekeying process in the next release.
+</p><p>
+I2PCon Toronto was a big success! All the presentations and videos are listed on the <a href="http://i2p-projekt.i2p/en/about/i2pcon/2015">I2PCon page</a>.
+</p><p>
+Come sempre consigliamo ad ogni utente di aggiornare il proprio sistema a questa versione. Il modo migliore per essere anonimi ed aiutare gli altri ad esserlo è eseguire un software aggiornato.
+</p><p>
+I2P will be at 33C3, please stop by our table and give us your ideas on how to improve the network. We will review our 2017 roadmap and priorities 2017 at the Congress.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2015/09/12/0.9.22-release"/>
+    <summary>La versione 0.9.22 risolve diversi bug; inoltre inizia la migrazione ad Ed25519.</summary>
+    <published>2015-09-12T18:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:49713025-cfb8-4ebb-aaaa-7805333efa6a</id>

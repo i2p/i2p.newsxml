@@ -2,18 +2,18 @@
 <feed xmlns:i2p="http://geti2p.net/en/docs/spec/updates" xmlns="http://www.w3.org/2005/Atom" xml:lang="az">
   <id>urn:uuid:60a76c80-d399-11d9-b91C-543213999af6</id>
   <title>I2P Xəbərlər</title>
-  <updated>2026-10-23T01:39:29.570261+00:00</updated>
+  <updated>2026-11-04T23:55:33.350481+00:00</updated>
   <link href="http://i2p-projekt.i2p/"/>
   <link href="http://tc73n4kivdroccekirco7rhgxdg5f3cjvbaapabupeyzrqwv5guq.b32.i2p/news.atom.xml" rel="self"/>
   <link href="http://dn3tvalnjz432qkqsvpfdqrwpqkw3ye4n4i2uyfr4jexvo3sp5ka.b32.i2p/news/news.atom.xml" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Xəbər axını və istiqamətləndiricinin yenilənməsi</subtitle>
-  <i2p:release date="2026-10-20" minVersion="0.9.9" minJavaVersion="17">
-    <i2p:version>2.14.0</i2p:version>
+  <i2p:release date="2026-11-04" minVersion="0.9.9" minJavaVersion="17">
+    <i2p:version>2.14.1</i2p:version>
     <i2p:update type="su3">
-      <i2p:torrent href="magnet:?xt=urn:btih:c4d86320d18e2695582cef4c6c3a983620b4e09a&amp;dn=i2pupdate-2.14.0.su3&amp;tr=http://opentracker.dg2.i2p/announce.php&amp;xl=21554514"/>
-      <i2p:url href="http://cmlvk6ux6hayoagl2atqxu7qqut52xbhas7znkxjytjz7eivzs3q.b32.i2p/2.14.0/i2pupdate.su3"/>
-      <i2p:url href="http://stats.i2p/i2p/2.14.0/i2pupdate.su3"/>
+      <i2p:torrent href="magnet:?xt=urn:btih:1f08cff0e4959da1ccc61d65618312772e5efdde&amp;tr=http://tracker2.postman.i2p/announce.php&amp;dn=i2pupdate-2.14.1"/>
+      <i2p:url href="http://cmlvk6ux6hayoagl2atqxu7qqut52xbhas7znkxjytjz7eivzs3q.b32.i2p/2.14.1/i2pupdate.su3"/>
+      <i2p:url href="http://stats.i2p/i2p/2.14.1/i2pupdate.su3"/>
     </i2p:update>
   </i2p:release>
   <i2p:blocklist signer="zzz@mail.i2p" sig="6:ZkIGxnGgMTM2UwglKaEzIhUUWqNXN4Ue4PWeOjOwhvdxTX9wi5KpczisUFunWLDty31-88LT665pdW6kxagYtjk4pQPNM8Ejq7UTOjWMNt4AuxkrlKh44BWiEbhjR9BBLivQWn3IqkiXtLMOC-GOrZeG77RlUa9Nl3jNzCfwDWr8sjy7-dF8qg8t1r18HPojHqSvV8IR9jlV8GYp~T36uOXKP30VwYL91yNhQWOzZtVatnAeFUBVSFvWJR9IHjmre-RZnkcS7RgPLgbp1i-0mTQkm-jCAuJX~chBGWQYJqJvCRi9om0Y093WEqRyNzOO7VyLbTo85t8Nzk8nxNSOowLw0SBWp5IC19R4K10iOfN-kld7EQJz4dbXLpctITY4RaDLOF4be6lWIBm1rV1-wbxT17a3zZSCE7-MRfeSofVo0qKx~B57MeDkWNrYdfhzgagRnEHRyc8M84p3QsqcmSgGdsXeiN~RZcWNmSgedTJ8ctkTGq9LxCPjrfhsjbsnL6HS7MjhOg4-g9WWJrQ1~mr6ovso-bK2f6TwLiyGrd--NGoQCFyLBo8WgTTxwbr3jEidmSqnJUj6IwgZEbf7523K5s9NhsFIc9I8iNQjsIT110T0cEPT~zr5bCdoAkPIcQMyZ2zUXexAQWP~R49LCUxGHHUuoGnDXKCVe2nMcdk=">
@@ -150,6 +150,64 @@
     <i2p:block>2a03:1b20:6:f011:0:0:0:a07e</i2p:block>
   </i2p:blocklist>
   <entry>
+    <id>urn:uuid:dba84ec9-eeba-433f-aba7-e89e0d28d8bd</id>
+    <title>I2P 2.14.1 Release</title>
+    <updated>2026-11-04T10:00:00+00:00</updated>
+    <author>
+      <name>zzz</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+I2P 2.14.1 is released with a fix for a serious bug affecting connectivity.
+The outbound NTCP2-PQ handshake did not account for the larger PQ key sizes and would always fail.
+The fix will improve connection reliability and netdb stability, especially for lower-bandwidth, non-floodfill routers.
+</p><p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/11/04/i2p_2.14.1_release"/>
+    <summary>I2P 2.14.1 Release</summary>
+    <published>2026-11-04T10:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:e709ce82-1e28-4709-abe0-590cd8fd1ee9</id>
+    <title>I2P 2.14.0 Release</title>
+    <updated>2026-10-20T21:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+I2P 2.14.0 is mostly bug fixes and hardening, with most of the work in the BitTorrent client (i2psnark).
+It includes bug fixes across several systems improving security and stability.
+</p>
+<p>
+i2psnark: magnet links now use all of their trackers, torrent creation and rechecking use less memory, and the client checks disk space before adding torrents and closes files properly.
+</p>
+<p>
+There are also a few security fixes, including a local downgrade that could bypass proxy authentication in i2ptunnel, an out-of-bounds read in garlic clove parsing, and a buffer overflow in NTCP.
+</p>
+<p>
+Under the hood, the streaming layer has some synchronization fixes, and tunnels no longer process duplicate fragments.
+</p>
+<p>
+For a detailed changelog, please see the <a href="/viewhistory">local changelog</a>.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/10/20/i2p_2.14.0_release"/>
+    <summary>I2P 2.14.0 Release</summary>
+    <published>2026-10-20T21:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:7a7e6b34-e814-4194-b5a3-0dd06c2075f9</id>
     <title>I2P 2.13.0 Release</title>
     <updated>2026-07-20T16:00:00+00:00</updated>
@@ -228,6 +286,42 @@ The best way to maintain security and help the network is to run the latest rele
     <link href="http://i2p-projekt.i2p/en/blog/2026/04/20/i2p-2.12.0-release/"/>
     <summary>I2P 2.12.0 Release</summary>
     <published>2026-04-20T22:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:81b7a4f9-b254-4402-bfbe-60a1a891bc2b</id>
+    <title>I2P 2.11.0 Release</title>
+    <updated>2026-02-09T15:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+As of this release, I2P now requires Java 17 or later.
+Please consult your operating system's documentation for how to update Java.
+I2P now also uses Jetty 12.
+Please check your router logs for migration issues.
+</p>
+<p>
+Work in this release continues to improve support for post-quantum cryptography.
+Post-Quantum crypto is now enabled at the ratchet layer by default.
+</p>
+<p>
+We have implemented the first round of mitigations to the ongoing spam attacks.
+Additional mitigations are being developed.
+</p>
+<p>
+The SAMv3 API has been upgraded to support new datagram types 2 and 3.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/02/09/i2p-2.11.0-release"/>
+    <summary>I2P 2.11.0 Release</summary>
+    <published>2026-02-09T15:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:9817d655-bf7c-4310-8b13-20f4cf904f83</id>
@@ -1347,6 +1441,24 @@ Yüksək trafik serverlərini işlədənlər, lazım olduqca həddləri nəzərd
     <link href="http://i2p-projekt.i2p/en/blog/2018/01/30/0.9.33-release"/>
     <summary>0.9.33 xəta düzəlişləri ilə</summary>
     <published>2018-01-30T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:dc95b7d9-0c55-472e-8cd9-cf485a495c2c</id>
+    <title>KAISER, Meltdown və Spectre</title>
+    <updated>2018-01-04T12:00:00+00:00</updated>
+    <author>
+      <name>echelon</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml"><p>Mobil telefonlar da daxil, dünya üzrə satılan bütün kompüterlərin müasir CPU'larında çox ciddi  problem aşkar edilib. Bu təhlükəsizlik problemləri "Kaiser", "Meltdown", "Specter" adlanır. </p>
+<p>KAISER / KPTI üçün texniki sənədi <a href="https://gruss.cc/files/kaiser.pdf" target="_blank"> KAISER.pdf </a>, Meltdown üçün <a href="https://meltdownattack.com/meltdown.pdf" target="_blank"> Meltdown.pdf </a>-də və SPECTRE-i <a href="https://spectreattack.com/spectre.pdf" target="_blank"> Spectre.pdf </a>-də tapa bilərsiniz. İntels-in cavabı <a href="https://newsroom.intel.com/news/intel-responds-to-security-research-findings/" target="_blank">Intels cavab</a> bölməsində qeyd olunub.</p>
+<p>Yeniləmələr mövcud olduqca I2P istifadəçiləri üçün sistemin yenilənməsi vacibdir. Windows 10 yamaları bu andan etibarən mövuddur, Windows 7 və 8 tezliklə olacaq. MacOS yamaları artıq mövcuddur. Bir çox Linux sistemlərində yeni düzəlişlərə sahib hesablama kodu var.  Bunlar Android üçün də aiddir, 2 yanvar 2018-ci il tarixli təhlükəsizlik düzəlişində bu məsələlər üçün bir yama var.
+Sistemlərinizi mümkün qədər tez bir zamanda yeniləyin.</p>
+</div>
+    </content>
+    <link href="https://gruss.cc/files/kaiser.pdf"/>
+    <summary>Hər sistemdə təhlükəsizlik problemləri tapıldı</summary>
+    <published>2018-01-04T12:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:a6fc490b-2877-4cbf-afa8-d6e7d4637440</id>

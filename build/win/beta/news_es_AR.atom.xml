@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <feed xmlns:i2p="http://geti2p.net/en/docs/spec/updates" xmlns="http://www.w3.org/2005/Atom" xml:lang="es_AR">
   <id>urn:uuid:60a76c80-d399-11d9-b91C-543213999af6</id>
-  <title>I2P News</title>
-  <updated>2026-10-23T01:45:28.625016+00:00</updated>
+  <title>Noticias de I2P</title>
+  <updated>2026-11-05T00:05:13.533337+00:00</updated>
   <link href="http://i2p-projekt.i2p/"/>
   <link href="http://tc73n4kivdroccekirco7rhgxdg5f3cjvbaapabupeyzrqwv5guq.b32.i2p/news.atom.xml" rel="self"/>
   <link href="http://dn3tvalnjz432qkqsvpfdqrwpqkw3ye4n4i2uyfr4jexvo3sp5ka.b32.i2p/news/news.atom.xml" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <subtitle>News feed, and router updates</subtitle>
+  <subtitle>Suscripción (feed) de noticias, y actualizaciones del router I2P</subtitle>
   <i2p:release date="2026-04-20" minVersion="1.5.0" minJavaVersion="17">
-    <i2p:version>2.12.0</i2p:version>
+    <i2p:version>2.14.0</i2p:version>
     <i2p:update type="su3">
-      <i2p:torrent href="magnet:?xt=urn:btih:1bda6439eac99fd81eb0e1b4dfff444d51fe4f9f&amp;dn=i2pwinupdate.su3&amp;tr=http://tracker2.postman.i2p/announce.php"/>
-      <i2p:url href="http://cmlvk6ux6hayoagl2atqxu7qqut52xbhas7znkxjytjz7eivzs3q.b32.i2p/2.12.0/i2pwinupdate.su3"/>
+      <i2p:torrent href="magnet:?xt=urn:btih:ca113e4961b2856bc6a1c120693a5bee5069dcbd&amp;tr=http://w7tpbzncbcocrqtwwm3nezhnnsw4ozadvi2hmvzdhrqzfxfum7wa.b32.i2p/a&amp;dn=I2P-Easy-Install-Bundle-2.14.0-signed.su3&amp;xl=81989280"/>
+      <i2p:url href="http://cmlvk6ux6hayoagl2atqxu7qqut52xbhas7znkxjytjz7eivzs3q.b32.i2p/2.14.0/i2pwinupdate.su3"/>
     </i2p:update>
   </i2p:release>
   <i2p:blocklist signer="zzz@mail.i2p" sig="6:ZkIGxnGgMTM2UwglKaEzIhUUWqNXN4Ue4PWeOjOwhvdxTX9wi5KpczisUFunWLDty31-88LT665pdW6kxagYtjk4pQPNM8Ejq7UTOjWMNt4AuxkrlKh44BWiEbhjR9BBLivQWn3IqkiXtLMOC-GOrZeG77RlUa9Nl3jNzCfwDWr8sjy7-dF8qg8t1r18HPojHqSvV8IR9jlV8GYp~T36uOXKP30VwYL91yNhQWOzZtVatnAeFUBVSFvWJR9IHjmre-RZnkcS7RgPLgbp1i-0mTQkm-jCAuJX~chBGWQYJqJvCRi9om0Y093WEqRyNzOO7VyLbTo85t8Nzk8nxNSOowLw0SBWp5IC19R4K10iOfN-kld7EQJz4dbXLpctITY4RaDLOF4be6lWIBm1rV1-wbxT17a3zZSCE7-MRfeSofVo0qKx~B57MeDkWNrYdfhzgagRnEHRyc8M84p3QsqcmSgGdsXeiN~RZcWNmSgedTJ8ctkTGq9LxCPjrfhsjbsnL6HS7MjhOg4-g9WWJrQ1~mr6ovso-bK2f6TwLiyGrd--NGoQCFyLBo8WgTTxwbr3jEidmSqnJUj6IwgZEbf7523K5s9NhsFIc9I8iNQjsIT110T0cEPT~zr5bCdoAkPIcQMyZ2zUXexAQWP~R49LCUxGHHUuoGnDXKCVe2nMcdk=">
@@ -149,6 +149,99 @@
     <i2p:block>2a03:1b20:6:f011:0:0:0:a07e</i2p:block>
   </i2p:blocklist>
   <entry>
+    <id>urn:uuid:dba84ec9-eeba-433f-aba7-e89e0d28d8bd</id>
+    <title>I2P 2.14.1 Release</title>
+    <updated>2026-11-04T10:00:00+00:00</updated>
+    <author>
+      <name>zzz</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+I2P 2.14.1 is released with a fix for a serious bug affecting connectivity.
+The outbound NTCP2-PQ handshake did not account for the larger PQ key sizes and would always fail.
+The fix will improve connection reliability and netdb stability, especially for lower-bandwidth, non-floodfill routers.
+</p><p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/11/04/i2p_2.14.1_release"/>
+    <summary>I2P 2.14.1 Release</summary>
+    <published>2026-11-04T10:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:1288614d-4ca7-49b7-84b7-2537d9dde39d</id>
+    <title>I2P for Windows 2.14.0</title>
+    <updated>2026-10-23T23:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+I2P 2.14.0 is mostly bug fixes and hardening, with most of the work in the BitTorrent client (i2psnark).
+It includes bug fixes across several systems improving security and stability.
+</p>
+<p>
+i2psnark: magnet links now use all of their trackers, torrent creation and rechecking use less memory, and the client checks disk space before adding torrents and closes files properly.
+</p>
+<p>
+There are also a few security fixes, including a local downgrade that could bypass proxy authentication in i2ptunnel, an out-of-bounds read in garlic clove parsing, and a buffer overflow in NTCP.
+</p>
+<p>
+Under the hood, the streaming layer has some synchronization fixes, and tunnels no longer process duplicate fragments.
+</p>
+<p>
+For a detailed changelog, please see the <a href="/viewhistory">local changelog</a>.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/10/20/i2p_2.14.0_release"/>
+    <summary>I2P 2.14.0 Release</summary>
+    <published>2026-10-23T23:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:e709ce82-1e28-4709-abe0-590cd8fd1ee9</id>
+    <title>I2P 2.14.0 Release</title>
+    <updated>2026-10-20T21:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+I2P 2.14.0 is mostly bug fixes and hardening, with most of the work in the BitTorrent client (i2psnark).
+It includes bug fixes across several systems improving security and stability.
+</p>
+<p>
+i2psnark: magnet links now use all of their trackers, torrent creation and rechecking use less memory, and the client checks disk space before adding torrents and closes files properly.
+</p>
+<p>
+There are also a few security fixes, including a local downgrade that could bypass proxy authentication in i2ptunnel, an out-of-bounds read in garlic clove parsing, and a buffer overflow in NTCP.
+</p>
+<p>
+Under the hood, the streaming layer has some synchronization fixes, and tunnels no longer process duplicate fragments.
+</p>
+<p>
+For a detailed changelog, please see the <a href="/viewhistory">local changelog</a>.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/10/20/i2p_2.14.0_release"/>
+    <summary>I2P 2.14.0 Release</summary>
+    <published>2026-10-20T21:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:7a7e6b34-e814-4194-b5a3-0dd06c2075f9</id>
     <title>I2P 2.13.0 Release</title>
     <updated>2026-07-20T16:00:00+00:00</updated>
@@ -272,6 +365,42 @@ We thank our friends at StormyCloud for resolving the build and signing issues t
     <link href="http://i2p-projekt.i2p/en/blog/post/2026/04/02/i2p_easy_install_2.11.0_release_fixed_cert"/>
     <summary>I2P Easy Install 2.11.0 Release, Fixed Certificate</summary>
     <published>2026-04-02T17:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:81b7a4f9-b254-4402-bfbe-60a1a891bc2b</id>
+    <title>I2P 2.11.0 Release</title>
+    <updated>2026-02-09T15:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+As of this release, I2P now requires Java 17 or later.
+Please consult your operating system's documentation for how to update Java.
+I2P now also uses Jetty 12.
+Please check your router logs for migration issues.
+</p>
+<p>
+Work in this release continues to improve support for post-quantum cryptography.
+Post-Quantum crypto is now enabled at the ratchet layer by default.
+</p>
+<p>
+We have implemented the first round of mitigations to the ongoing spam attacks.
+Additional mitigations are being developed.
+</p>
+<p>
+The SAMv3 API has been upgraded to support new datagram types 2 and 3.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/2026/02/09/i2p-2.11.0-release"/>
+    <summary>I2P 2.11.0 Release</summary>
+    <published>2026-02-09T15:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:e53da861-5014-4fe4-b943-95c4780083c5</id>
@@ -469,6 +598,25 @@ Pedimos disculpas por el problema y estamos trabajando en una solución.
     <published>2025-02-08T16:00:00+00:00</published>
   </entry>
   <entry>
+    <id>urn:uuid:5fa1a2c4-04a8-4b24-95e1-0fe6594cb320</id>
+    <title>Easy-Install for Windows Release 2.8.0</title>
+    <updated>2025-02-03T16:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+This release updates the embedded I2P router to I2P 2.8.0.
+It also updates the embedded I2P Firefox profile to 2.8.0.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2025/02/03/i2p_2.8.0_release"/>
+    <summary>I2P Easy-Install 2.8.0</summary>
+    <published>2025-02-03T16:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:06f15e55-4cdb-4d17-9d55-a0b289017994</id>
     <title>Lanzamiento de I2P 2.8.0</title>
     <updated>2025-02-03T13:00:00+00:00</updated>
@@ -491,22 +639,22 @@ La mejor manera de mantener la seguridad y ayudar a la red es ejecutar la últim
   </entry>
   <entry>
     <id>urn:uuid:1d9a0eaf-148c-4c97-9c27-f8f15be29ef6</id>
-    <title>Easy-Install for Windows Release 2.8.0</title>
-    <updated>2024-10-12T16:00:00+00:00</updated>
+    <title>Easy-Install for Windows Release 2.7.0</title>
+    <updated>2024-10-20T16:00:00+00:00</updated>
     <author>
       <name>idk</name>
     </author>
     <content type="xhtml">
       <div xmlns="http://www.w3.org/1999/xhtml">
 <p>
-This release updates the embedded I2P router to I2P 2.8.0.
-It also updates the embedded I2P Firefox profile to 2.8.0.
+This release updates the embedded I2P router to I2P 2.7.0.
+It also updates the embedded I2P Firefox profile to 2.7.0.
 </p>
 </div>
     </content>
-    <link href="http://i2p-projekt.i2p/en/blog/post/2025/02/03/i2p_2.8.0_release"/>
-    <summary>I2P Easy-Install 2.8.0</summary>
-    <published>2024-10-12T16:00:00+00:00</published>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2024/10/08/i2p_2.7.0_release"/>
+    <summary>I2P Easy-Install 2.7.0</summary>
+    <published>2024-10-20T16:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:f6a17bb2-0c3c-4028-9e1e-bf1b9a9439c0</id>
@@ -536,6 +684,25 @@ La mejor manera de mantener la seguridad y ayudar a la red es ejecutar la últim
     <published>2024-10-08T10:00:00+00:00</published>
   </entry>
   <entry>
+    <id>urn:uuid:eda5b6e0-8d11-4410-9088-f892e9ea4d5f</id>
+    <title>Easy-Install for Windows Release 2.6.1</title>
+    <updated>2024-08-26T18:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+This release updates the embedded I2P router to I2P 2.6.1.
+It also updates the embedded I2P Firefox profile to 2.6.2.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2024/08/26/easy-install_for_windows_release_2.6.1"/>
+    <summary>I2P Easy-Install 2.6.1</summary>
+    <published>2024-08-26T18:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:818bda0d-22a4-48a9-9745-503db1d2f632</id>
     <title>Publicada la versión 2.6.1 de I2P</title>
     <updated>2024-08-06T13:00:00+00:00</updated>
@@ -552,6 +719,26 @@ La mejor manera de mantener la seguridad y ayudar a la red es ejecutar la últim
     <link href="http://i2p-projekt.i2p/en/blog/2024/08/06/2.6.1-release"/>
     <summary>Publicada la versión 2.6.1 de I2P</summary>
     <published>2024-08-06T13:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:a58ced07-3a33-4294-9bb5-e344feb84754</id>
+    <title>Easy-Install for Windows Release 2.6.0</title>
+    <updated>2024-07-20T23:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+This release of the I2P Easy-Install bundle updates the embedded I2P router to I2P 2.6.0.
+It also includes an updated I2P Firefox Profile, an updated version of I2P in Private Browsing, and updated browser plugins.
+Discovery of browser configuration has been improved on some platforms.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2024/07/20/easy-install_for_windows_release_2.6.0"/>
+    <summary>I2P Easy-Install 2.6.0</summary>
+    <published>2024-07-20T23:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:7a55a68d-d01e-4538-ab87-216550a4e40e</id>
@@ -578,6 +765,28 @@ La mejor manera de mantener la seguridad y ayudar a la red es ejecutar la últim
     <link href="http://i2p-projekt.i2p/en/blog/2024/07/19/i2p-2.6.0-release"/>
     <summary>Publicada la versión 2.6.0 de I2P</summary>
     <published>2024-07-19T22:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:0a728047-f126-4ce2-91a1-c09dd11a9a8b</id>
+    <title>Easy-Install for Windows Release 2.5.2</title>
+    <updated>2024-05-15T23:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+I2P 2.5.2 is released to fix a bug introduced in 2.5.0 causing truncation of some HTTP content.
+</p>
+<p>
+As usual, we recommend that you update to this release.
+The best way to maintain security and help the network is to run the latest release.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2024/05/15/2.5.2-Release"/>
+    <summary>2.5.2 with HTTP fix</summary>
+    <published>2024-05-15T23:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:2afb1b0a-0ba3-466b-a665-ccdd5ede9ccf</id>
@@ -637,6 +846,28 @@ Se están discutiendo otras mitigaciones, pero todavía se está trabajando en u
     <published>2024-04-25T22:00:00+00:00</published>
   </entry>
   <entry>
+    <id>urn:uuid:bf83d82a-0849-474f-b883-73cf8e779bde</id>
+    <title>Easy-Install for Windows Release 2.5.0</title>
+    <updated>2024-04-08T22:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+This latest release of the I2P Easy-Install Bundle for Windows revises the packaging of the bundle to be self-contained and portable.
+The profile manager is moved to an I2P plugin and un-bundled from the router launcher itself, enabling it to be updated without a router update or even a router restart.
+Many of these changes were previewed in the recent pre-releases.
+During testing we chose to disable Chromium-wrapping capabilities, meaning the bundle still depends on an existing Firefox installation.
+The profile manager has also been integrated with the desktop UI.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2024/4/8/easy-install_for_windows_release_2.5.0"/>
+    <summary>I2P Easy-Install Bundle for Windows 2.5.0</summary>
+    <published>2024-04-08T22:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:d0b633da-0f36-409e-9b2a-9a3b03b033c3</id>
     <title>Nueva versión I2P 2.5.0</title>
     <updated>2024-04-08T10:00:00+00:00</updated>
@@ -665,6 +896,57 @@ La mejor manera de mantener la seguridad y ayudar a la red es ejecutar la últim
     <published>2024-04-08T10:00:00+00:00</published>
   </entry>
   <entry>
+    <id>urn:uuid:94cffa29-35bd-41d6-adc8-f5cb407f8012</id>
+    <title>Easy-Install for Windows Release 2.4.9</title>
+    <updated>2024-03-20T15:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+    <p>This is a pre-release of the I2P Easy-Install Bundle for Windows.
+        This changes how the I2P bundle and browser profile manager are installed and integrated with the host system.
+        The Easy-Install bundle is now a "portable" system that can be moved to different locations within or between Windows file-systems while retaining all built-in functionality.
+        A shortcut for starting the I2P router is still provided by the installer for convenience, but the shortcuts for starting the I2P Browser are now integrated with the I2P desktop UI.</p>
+        
+        <p>The browser profile manager itself has been split away from the monolithic I2P router+Java/jpackage, and moved into an I2P plugin managed by the router.
+        While this was done primarily to reduce how complex the existing code was, this also results in behavior which is closer to the main distribution of I2P for Windows and will lead to a more flexible installer, which can bundle additional default plugins and may be suitable for installation as a Windows service.
+        I2P Plugins can also be updated independently of the router that hosts them, so it will be possible to update the browser profile manager independently of the router itself.
+        It also means that the browser profile manager can be un-installed by uninstalling the plugin, and much more importantly that the browser profile manager is now compatible with all Java I2P distributions.</p>
+        
+        <p><strong>Why a dev build 3 weeks before the release?</strong></p>
+        
+        <p>By further delineating the components of the bundle, these changes also affected how the release process happens.
+        In particular the build process of each component has been encapsulated in a CI description which can be reproduced on a local PC.
+        This simplifies and automates the build process by ensuring that up-to-date build tools are installed in a brand-new container for every build.
+        In effect this should speed up the release process for I2P Easy-Install for Windows considerably.
+        This release is a test-run of the new process, so I can document what is going on.
+        It breaks down roughly like this:</p>
+        
+        <ul>
+        <li>It takes ~22 minutes to compile all the targets for the <code>i2p.plugins.firefox</code> and make the resulting artifacts available. During this process, I must insert 1 HSM and enter 1 password. (This part used to be about 30 steps, now it takes 1)</li>
+        <li>It takes ~22 minutes to compile all the targets for the <code>i2p.firefox</code> project and make the resulting artifacts available. This process produces only unsigned artifacts identified by their hashes, and is non-interactive. (This part used to be around 60 steps the first time, and 40 steps each additional time)</li>
+        <li><code>i2p.firefox</code> updates are signed in their <code>.su3</code> form. The <code>NSIS</code>-powered <code>.exe</code> installer is the current updater. The next step is to sign <em>just this installer</em> and generate a torrent of the result. (This process used to depend on the previous build process and couldn't be done independently. Now it takes about 30 seconds)</li>
+        <li>Generate and sign a newsfeed to notify the users of an update. This process is the only process that is <strong>slower</strong> when containerized, because there are dozens of feeds to be signed in their respective containers. It takes about an hour.</li>
+        </ul>
+        
+        <p>For you the end user, nothing much should change.
+        You'll get your updates a lot faster, and have more options available for testing.
+        The same installer is used for the updater, and the process is handled the same way.
+        However for developers, testers, and maintainers, this release will result in big changes for the better.</p>
+        
+        <p>This release still embeds a <code>2.4.0</code> Java I2P router. No changes have been made to update the embedded router.
+        Network behavior will be unchanged until the official <code>2.5.0</code> release.</p>
+        
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2024/3/20/easy-install_for_windows_release_2.4.9"/>
+    <summary>I2P Easy-Install Bundle for Windows 2.4.9</summary>
+    <published>2024-03-20T15:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:6be01098-562b-48f9-b205-455c0d9665a7</id>
     <title>Lanzamiento de I2P 2.4.0 con mejoras en la congestión y la seguridad de NetDB.</title>
     <updated>2023-12-18T20:00:00+00:00</updated>
@@ -688,6 +970,50 @@ La mejor manera de mantener la seguridad y ayudar a la red es ejecutar la últim
     <link href="http://i2p-projekt.i2p/en/blog/2023/12/18/i2p-2.4.0-release-with-congestion-and-netdb-security-improvements/"/>
     <summary>Lanzamiento de I2P 2.4.0 con mejoras en la congestión y la seguridad de NetDB.</summary>
     <published>2023-12-18T20:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:dba13cd7-443c-450d-a888-3ad8880f8a2d</id>
+    <title>Easy-Install for Windows Release 2.3.0</title>
+    <updated>2023-07-10T23:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+    The I2P Easy-Install bundle for Windows version 2.3.0 has now been released.
+    As usual, this release includes an updated version of the I2P router.
+    This extends to security issues which affect people hosting services on the network.
+</p>
+<p>
+    This will be the last release of the Easy-Install bundle which will be incompatible with the I2P Desktop GUI.
+    It has been updated to include new versions of all included webextensions.
+    A longstanding bug in I2P in Private Browsing which makes it incompatible with custom themes has been fixed.
+    Users are still advised to *not* install custom themes.
+    Snark tabs are not automatically pinned to the top of the tab order in Firefox.
+    Except for using alternate cookieStores, Snark tabs now behave as normal browser tabs.
+</p>
+<p>
+    <b>Unfortunately, this release is still an unsigned <code>.exe</code> installer.</b>
+    Please verify the checksum of the installer before using it.
+    <b>The updates, on the other hand</b> are signed by my I2P signing keys and therefore safe.
+</p>
+<p>
+    This release was compiled with OpenJDK 20.
+    It uses i2p.plugins.firefox version 1.1.0 as a library for launching the browser.
+    It uses i2p.i2p version 2.3.0 as an I2P router, and to provide applications.
+    As always it is recommended that you update to the latest version of the I2P router at your earliest convenient opportunity.
+</p>
+<ul>
+    <li><a href="http://git.idk.i2p/I2P_Developers/i2p.firefox/-/tree/i2p-firefox-2.3.0">Easy-Install Bundle Source</a></li>
+    <li><a href="http://git.idk.i2p/I2P_Developers/i2p.i2p/-/tree/i2p-2.3.0">Router Source</a></li>
+    <li><a href="http://git.idk.i2p/I2P_Developers/i2p.plugins.firefox/-/tree/1.1.0">Profile Manager Source</a></li>
+</ul>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2023/7/10/easy-install_for_windows_release_2.3.0"/>
+    <summary>I2P Easy-Install for Windows 2.3.0 Release</summary>
+    <published>2023-07-10T23:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:68a13d95-a56a-4a69-9888-4378e0d180ac</id>
@@ -748,6 +1074,45 @@ La mejor manera de mantener la seguridad y ayudar a la red es ejecutar la últim
     <published>2023-04-12T03:00:00+00:00</published>
   </entry>
   <entry>
+    <id>urn:uuid:dd6a31af-009b-4eed-be23-041f8440a641</id>
+    <title>I2P Easy-Install 2.2.0 for Windows release</title>
+    <updated>2023-03-20T18:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+    The I2P Easy-Install bundle for Windows version 2.2.0 has been released.
+    As usual, this release includes an updated version of the I2P Router.
+    This release of I2P provides improved strategies for dealing with network congestion.
+    These should improve performance, connectivity, and secure the long-term health of the I2P network.
+    It also includes several minor bugfixes and stability improvements when managing the router updates.
+    It is now better at co-existing with other I2P routers on the same device.
+</p>
+<p>
+    <b>Unfortunately, this release is still an unsigned <code>.exe</code> installer.</b>
+    Please verify the checksum of the installer before using it.
+    <b>The updates, on the other hand</b> are signed by my I2P signing keys and therefore safe.
+</p>
+<p>
+    This release was compiled with OpenJDK 19.
+    It uses i2p.plugins.firefox version 1.0.9 as a library for launching the browser.
+    It uses i2p.i2p version 2.2.0 as an I2P router, and to provide applications.
+    As always it is recommended that you update to the latest version of the I2P router at your earliest convenient opportunity.
+</p>
+<ul>
+    <li><a href="http://git.idk.i2p/I2P_Developers/i2p.firefox/-/tree/i2p-firefox-2.2.0">Easy-Install Bundle Source</a></li>
+    <li><a href="http://git.idk.i2p/I2P_Developers/i2p.i2p/-/tree/i2p-2.2.0">Router Source</a></li>
+    <li><a href="http://git.idk.i2p/I2P_Developers/i2p.plugins.firefox/-/tree/1.0.9">Profile Manager Source</a></li>
+</ul>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2023/3/20/i2p_easy-install_2.2.0_for_windows_release"/>
+    <summary>SUMMARY_HERE</summary>
+    <published>2023-03-20T18:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:3b44ff84-d820-4976-bb4a-9c6e4dd3e362</id>
     <title>Nueva versión 2.2.0. Mitigación de los ataques DDoS y ajustes del subsistema de streaming.</title>
     <updated>2023-03-13T17:00:00+00:00</updated>
@@ -800,6 +1165,49 @@ La mejor manera de mantener la seguridad y ayudar a la red es ejecutar la últim
     <published>2023-02-09T23:00:00+00:00</published>
   </entry>
   <entry>
+    <id>urn:uuid:0e16492e-a30d-4cbc-80bf-503b3837e283</id>
+    <title>I2P Easy Install for Windows 2.1.0</title>
+    <updated>2023-01-13T01:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+    The I2P Easy-Install bundle for Windows version 2.1.0 has been released.
+    As usual, this release includes an updated version of the I2P Router.
+    This release of I2P provides improved strategies for dealing with network congestion.
+    These should improve performance, connectivity, and secure the long-term health of the I2P network.
+</p>
+<p>
+    This release features mostly under-the-hood improvements to the browser profile launcher.
+    Compatibility with Tor Browser Bundle has been improved by enabling TBB configuration through environment variables.
+    The Firefox profile has been updated, an the base versions of the extensions have been updated.
+    Improvements have been made throughout the codebase and the deployment process.
+</p>
+<p>
+    <b>Unfortunately, this release is still an unsigned <code>.exe</code> installer.</b>
+    Please verify the checksum of the installer before using it.
+    <b>The updates, on the other hand</b> are signed by my I2P signing keys and therefore safe.
+</p>
+<p>
+    This release was compiled with OpenJDK 19.
+    It uses i2p.plugins.firefox version 1.0.7 as a library for launching the browser.
+    It uses i2p.i2p version 2.1.0 as an I2P router, and to provide applications.
+    As always it is recommended that you update to the latest version of the I2P router at your earliest convenient opportunity.
+</p>
+<ul>
+    <li><a href="http://git.idk.i2p/I2P_Developers/i2p.firefox/-/tree/i2p-firefox-2.1.0">Easy-Install Bundle Source</a></li>
+    <li><a href="http://git.idk.i2p/I2P_Developers/i2p.i2p/-/tree/i2p-2.1.0">Router Source</a></li>
+    <li><a href="http://git.idk.i2p/I2P_Developers/i2p.plugins.firefox/-/tree/1.0.7">Profile Manager Source</a></li>
+</ul>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2023/01/13/i2p_easy_install_for_windows_2.1.0"/>
+    <summary>Windows Easy-Install Bundle 2.1.0 released to improve stability, performance.</summary>
+    <published>2023-01-13T01:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:68f9a58c-de7f-493e-8cb7-c0ceeda78007</id>
     <title>Publicada la 2.1.0</title>
     <updated>2023-01-09T12:00:00+00:00</updated>
@@ -826,6 +1234,34 @@ de mantener la seguridad y ayudar a la red, es ejecutar la última versión.</p>
     <link href="http://i2p-projekt.i2p/en/blog/2023/01/09/2.1.0-release"/>
     <summary>2.1.0 con varias correcciones de SSU2</summary>
     <published>2023-01-09T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:df1ead45-ee60-410b-a776-0c608116ee30</id>
+    <title>I2P Easy-Install for Windows 2.0.0 Update, Unsigned EXE</title>
+    <updated>2022-11-23T01:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+    In this release, support has been added for most major browsers, including all major Firefox(Gecko) and Chromium forks.
+    Compatibility with external I2P Service installs and un-bundled I2P user installs has been improved.
+    The Easy-Install bundle can now detect other I2P routers and prompt the user to launch them instead, if they already have I2P.
+    The browser extensions have been updated to the latest versions.
+    The Easy-Install now has access to `i2p.plugins.firefox`'s usability mode via the `-usability` command-line flag.
+    The default mode is the "Strict" mode where Javascript is disabled by NoScript.
+    In usability mode, Javascript is restricted by JShelter.
+    For more details, see the profile manager repository at i2pgit.org.
+</p>
+<p>
+    It is recommended that you update to this release for the best security, privacy, and performance, and to help the network.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2022/11/23/easy_install_bundle_2.0.0"/>
+    <summary>The I2P Easy-Install bundle for Windows has been released.</summary>
+    <published>2022-11-23T01:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:adf95235-a183-4870-b5fa-99752e3657d2</id>
@@ -864,6 +1300,62 @@ de mantener la seguridad y ayudar a la red, es ejecutar la última versión.</p>
     <link href="http://i2p-projekt.i2p/en/blog/"/>
     <summary>Algunas publicaciones de blog recientes</summary>
     <published>2022-10-12T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:41ccd648-2087-4465-abe3-0b56a9d6db4e</id>
+    <title>I2P Easy-Install Bundle 1.9.5</title>
+    <updated>2022-09-07T18:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+<p>
+This point release includes a bug fix in the included I2P router, which resolves
+a highly obscure bug where the context clock is out of sync with the clock in
+use by the File System, resulting in a router which is unable to read the current
+state of it's own NetDB. Although this bug has only been observed on Windows 11
+so far, it is highly recommended that all users update to the new build.
+</p>
+<p>
+This release also features faster startup times improved stability in the profile
+manager.
+</p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2022/09/07/easy_install_bundle_1.9.5"/>
+    <summary>I2P Easy-Install Bundle 1.9.5 Point Release</summary>
+    <published>2022-09-07T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:65dbab43-5817-4798-9c2b-87d403f4ee7c</id>
+    <title>Windows Easy-Install Bundle 1.9.0 - Major Stability/Compatibility Improvements</title>
+    <updated>2022-08-28T23:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <p>
+            This release includes the new I2P 1.8.0 router and is based on Java 18.02.1.
+        </p>
+        <p>
+            The old batch scripts have been phased out in favor of a more flexible and stable solution in the jpackage itself. This should fix all bugs related to path-finding and path-quoting which were present in the batch scripts. After you upgrade, the batch scripts can be safely deleted. They will be removed by the installer in the next update.
+        </p>
+        <p>
+            A sub-project for managing browsing tools has been started: <a href="http://git.idk.i2p/idk/i2p.plugins.firefox">i2p.plugins.firefox</a> which has extensive capabilities for configuring I2P browsers automatically and stably on many platforms. This was used to replace the batch scripts but also functions as a cross-platform I2P Browser management tool. Contributions are welcome.
+        </p>
+        <p>
+            This release improves compatibility with externally-running I2P routers such as those provided by the IzPack installer and by third-party router implementations such as i2pd. By improving external router discovery it requires less of a system's resources, improves start-up time, and prevents resource conflicts from occurring.
+        </p>
+        <p>
+            Besides that, the profile has been updated to the latest version of the Arkenfox profile. I2P in Private Browsing and NoScript have both been updated. The profile has been restructured in order to allow for evaluating different configurations for different threat models.
+        </p>
+</div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2022/08/28/easy_install_bundle_1.9.0"/>
+    <summary>This update includes the new 1.9.0 router and major quality-of-life improvements for bundle users</summary>
+    <published>2022-08-28T23:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:b998384f-08ae-4979-908b-2f57e72b05f5</id>
@@ -922,6 +1414,46 @@ Gracias a StormyCloud por su apoyo, y por favor considere una <a href="http://st
     <published>2022-08-05T11:00:00+00:00</published>
   </entry>
   <entry>
+    <id>urn:uuid:6dc28ef4-9628-46d6-83e7-72a6e3f2836e</id>
+    <title>Update for Windows Easy-Install Bundle 1.8.0</title>
+    <updated>2022-05-23T13:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <p>
+            This release includes the new I2P 1.8.0 router and is based on Java 17.03.
+        </p>
+        <p>
+            New installations will be done without admin rights, making the updates fully silent for new installs. Admin installs will still require an elevation prompt to update. If you have installed I2P with the IzPack installer, a jpackage will not be installed.
+        </p>
+        <p>
+            The launcher scripts have been fixed to avoid launching multiple instances of I2P when run repeatedly before I2P has a chance to start. The profile selector was fixed to work with IzPack installs in admin-less mode.
+        </p>
+        <p>
+            I2P in Private Browsing was updated with experimental machine translations for multiple new languages. Community members are invited to contribute to them directly via Gitlab or Github for now.
+            <ul>
+                <li>Arabic</li>
+                <li>Chinese</li>
+                <li>French</li>
+                <li>German</li>
+                <li>Italian</li>
+                <li>Japanese</li>
+                <li>Portugese</li>
+                <li>Russian</li>
+            </ul>
+        </p>
+        <p>
+            As always, it is recommended that you update to the latest release for compatibility, stability, and security.
+        </p>
+    </div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2022/5/23/1.8.0-Release"/>
+    <summary>This update includes the new 1.8.0, new languages, and profile/launcher improvements</summary>
+    <published>2022-05-23T13:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:ad7c438d-01c6-435b-b290-855190d73b73</id>
     <title>1.8.0 Liberado</title>
     <updated>2022-05-23T12:00:00+00:00</updated>
@@ -951,6 +1483,46 @@ de mantener la seguridad y ayudar a la red, es ejecutar la última versión.</p>
     <published>2022-05-23T12:00:00+00:00</published>
   </entry>
   <entry>
+    <id>urn:uuid:690fddd1-2f40-4a15-9491-5db2413ad6ec</id>
+    <title>Update for Windows Jpackage 1.7.6</title>
+    <updated>2022-05-08T22:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <p>
+            This release will show a warning that the .exe is un-signed. This is normal and temporary. The relase is verified by I2P's update mechanism instead.
+        </p>
+        <p>
+            This release makes sure that new configuration files, which are essential to supporting multiple I2P routers, are included in the final build.
+        </p>
+    </div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2022/05/08/CHANGEME_URL_HERE"/>
+    <summary>Fixes a missing config file, temporary unsigned exe</summary>
+    <published>2022-05-08T22:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:6ee4b12e-dc0b-4928-9409-886896f60105</id>
+    <title>Update for Windows Jpackage 1.7.5</title>
+    <updated>2022-05-05T19:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <p>
+            This release fixes an issue where the a jpackaged I2P router was prioritized over a non-jpackaged I2P router when the non-jpackaged router should have been preferred.
+        </p>
+        <p> It is recommended that all users update to the latest version.</p>
+    </div>
+    </content>
+    <link href="http://git.idk.i2p/I2P_Developers/i2p.firefox/-/issues/17"/>
+    <summary>Fixes a broken priority when a non-jpackaged router is in use</summary>
+    <published>2022-05-05T19:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:0b18adce-f766-45bf-bf12-dc0b32951a71</id>
     <title>Instalar las actualizaciones esenciales de Java/Jpackage</title>
     <updated>2022-04-22T11:00:00+00:00</updated>
@@ -969,6 +1541,27 @@ fuentes de noticias de los paquetes.</p>
     <link href="http://i2p-projekt.i2p/en/blog/2022/04/21/jpackage-update-for-java-cve-2022-21449"/>
     <summary/>
     <published>2022-04-22T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:23c541fa-c0cb-4f5c-91a7-f0f1fc3c8f24</id>
+    <title>Update for Windows Jpackage 1.7.4</title>
+    <updated>2022-04-21T11:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <p>
+            This package updates the embedded Java Virtual Machine to Java 17.03, and switches to the more rapidly updated Oracle distribution of the OpenJDK. this resolves CVE-2022-21449 for the Windows Easy-Install package.
+        </p>
+        <p>
+            It also enables installation to be performed "Adminlessly" without placing the I2P router into the Program Files directory. This will be the default behavior for new installations.
+        </p>
+    </div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2022/04/21/Easy-Install-Updates.html"/>
+    <summary>Fix for CVE-2022-21449: Psychic Signatures in Java</summary>
+    <published>2022-04-21T11:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:5136d7e2-5957-4310-a69a-8882d9c88228</id>
@@ -1009,6 +1602,24 @@ de mantener la seguridad y ayudar a la red, es ejecutar la última versión.</p>
     <published>2022-02-21T12:00:00+00:00</published>
   </entry>
   <entry>
+    <id>urn:uuid:fb49443f-a87a-424f-84ae-6252392bfe7e</id>
+    <title>Update for Windows Jpackage 1.6.1</title>
+    <updated>2021-12-11T21:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <p>
+            This release of the I2P Easy-Install bundle upgrades the jpackaged I2P router to the latest released version, 1.6.1. It also includes extension updates.
+        </p>
+    </div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2021/11/29/1.6.0-Release"/>
+    <summary>Update 1.6.1</summary>
+    <published>2021-12-11T21:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>urn:uuid:edd3c726-6c3e-4840-9801-5d41627ec1cf</id>
     <title>1.6.0 Liberado</title>
     <updated>2021-11-29T12:00:00+00:00</updated>
@@ -1031,6 +1642,30 @@ de mantener la seguridad y ayudar a la red, es ejecutar la última versión.</p>
     <link href="http://i2p-projekt.i2p/en/blog/2021/11/29/1.6.0-Release"/>
     <summary>1.6.0 habilita nuevos mensajes de construcción de túneles</summary>
     <published>2021-11-29T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:49619c67-d629-4f15-a21d-569aba3f8a4c</id>
+    <title>Update for Windows Jpackage 1.5.1</title>
+    <updated>2021-11-02T19:00:00+00:00</updated>
+    <author>
+      <name>idk</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <p>
+            This is the first update of our jpackaged "Easy-Install" bundle for Windows. In this update, the HTTPS Everywhere will begin to self-disable on recent versions of Firefox. I2P in Private Browsing is updated to version 1.26. NoScript is updated to 11.2.11.
+            The jpackaged I2P Router was built with Adoptium JDK 17 and I2P version 1.5.1, which is a branch of 1.5.0 for the update. For more details on how the release process works, visit <a href="http://git.idk.i2p/I2P_Developers/i2p.firefox">
+the gitlab repository</a>.
+        </p>
+        <p>
+            We want your feedback! Please let us know what you think of this new version of I2P. We're also interested in revising and finalizing the set of recommended browser extensions in the next update. Please visit <a href="http://git.idk.i2p/I2P_Developers/i2p.firefox/issues">to
+participate in the discussion, report issues, and request features</a>.
+        </p>
+    </div>
+    </content>
+    <link href="http://i2p-projekt.i2p/en/blog/post/2021/11/02/i2p-jpackage-1.5.1"/>
+    <summary>1.5.1 With Extension Updates and Bugfixes</summary>
+    <published>2021-11-02T19:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:87e8a1b1-d683-4e8e-9f5a-b1ac746b3ae9</id>
@@ -1498,6 +2133,23 @@ de mantener la seguridad y ayudar a la red, es ejecutar la última versión.</p>
     <link href="http://i2p-projekt.i2p/en/blog/2018/01/30/0.9.33-release"/>
     <summary>0.9.33 con correcciones de fallos</summary>
     <published>2018-01-30T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>urn:uuid:dc95b7d9-0c55-472e-8cd9-cf485a495c2c</id>
+    <title>KAISER, Meltdown y Spectre</title>
+    <updated>2018-01-04T12:00:00+00:00</updated>
+    <author>
+      <name>echelon</name>
+    </author>
+    <content type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml"><p>Se ha encontrado un problema muy serio en CPUs modernas que están instaladas en casi todas las computadoras vendidas por todo el mundo, incluyendo móviles. Esos problemas de seguridad se llaman "Kaiser", "Meltdown", y "Spectre".</p>
+<p>El documento técnico (whitepaper) para KAISER/KPTI puede encontrarse bajo <a href="https://gruss.cc/files/kaiser.pdf" target="_blank">KAISER.pdf</a>, el de Meltdown bajo <a href="https://meltdownattack.com/meltdown.pdf" target="_blank">Meltdown.pdf</a>, y el de SPECTRE bajo<a href="https://spectreattack.com/spectre.pdf" target="_blank">Spectre.pdf</a>. La primera respuesta de Intel está listada bajo <a href="https://newsroom.intel.com/news/intel-responds-to-security-research-findings/" target="_blank">Intels response</a>.</p>
+<p>Es importante para nuestros usuarios de I2P actualizar su sistema, en tanto las actualizaciones estén disponibles. Los parches para Windows 10 ya están disponibles, los de Windows 7 y 8 les seguirán pronto. Los parches para MacOS también están ya disponibles. Muchos sistemas Linux también tienen disponible un Kernel más reciente con una corrección incluida. Lo mismo se aplica a Android, cuya reparación de seguridad de 2 enero de 2018 incluye un parche para estos problemas. Por favor, actualice sus sistemas tan pronto como estén disponibles y sea posible.</p>
+</div>
+    </content>
+    <link href="https://gruss.cc/files/kaiser.pdf"/>
+    <summary>Problemas de seguridad encontrados en casi cualquier sistema</summary>
+    <published>2018-01-04T12:00:00+00:00</published>
   </entry>
   <entry>
     <id>urn:uuid:a6fc490b-2877-4cbf-afa8-d6e7d4637440</id>
